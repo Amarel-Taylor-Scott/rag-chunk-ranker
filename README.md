@@ -14,8 +14,8 @@ A lightweight, dependency-free BM25-style relevance ranker for Retrieval-Augment
 
 ```bash
 # Clone or download the project
-git clone https://github.com/yourusername/bm25-rag-ranker.git
-cd bm25-rag-ranker
+git clone https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker.git
+cd rag-chunk-ranker
 
 # No installation needed - just import the module
 python3 -c "from bm25_ranker import rank_chunks; print(rank_chunks('query', ['chunk1', 'chunk2']))"
@@ -135,6 +135,13 @@ chunks = ["python code", "java code", "go code"]
 results = rank_chunks("python java", chunks, stopwords=custom_stops)
 # Both terms are stopwords, so returns empty
 ```
+
+## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
+
+- Calibrate BM25 scores onto a continuous `0-100` analog confidence scale (`70%` default usable confidence floor for non-contested factual retrieval) rather than collapsing evidence into binary toggles.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog contention engine, RFC 8785 JCS delta sync, and STDIO/HTTP MCP server.
+- **[Teleion Labs](https://teleionlabs.com/)**: Free hosted remote MCP Org Brain with vector search, knowledge graphs, and interactive [Analog Context Grader](https://app.teleionlabs.com/grader).
+- See [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for agent integration and academic citations.
 
 ## License
 

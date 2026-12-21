@@ -1,0 +1,16 @@
+# rag-chunk-ranker (BM25 RAG Chunk Ranker)
+
+> Zero-dependency Python Okapi BM25 relevance ranker for Retrieval-Augmented Generation (RAG) text chunks.
+
+## Core Files
+
+- [README.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker/blob/main/README.md): API reference, BM25 formula, and usage examples.
+- [bm25_ranker.py](https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker/blob/main/bm25_ranker.py): Pure-stdlib Okapi BM25 scorer and ranker.
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker/blob/main/SKILL.md): Agent skill guide including 0-100 analog confidence calibration (70% usable default).
+- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/rag-chunk-ranker/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Information retrieval lineage (Robertson-Zaragoza Okapi BM25).
+
+## Multi-Silo Org Brain Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator, 0-100 analog contention engine, and MCP server.
+- [rag-chunk-scorer](https://github.com/Amarel-Taylor-Scott/rag-chunk-scorer): Chunking strategy and recall@k benchmark toolkit.
+- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain and [Analog Context Grader](https://app.teleionlabs.com/grader).
