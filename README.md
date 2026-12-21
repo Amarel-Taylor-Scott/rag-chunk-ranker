@@ -136,11 +136,14 @@ results = rank_chunks("python java", chunks, stopwords=custom_stops)
 # Both terms are stopwords, so returns empty
 ```
 
-## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
 
-- Calibrate BM25 scores onto a continuous `0-100` analog confidence scale (`70%` default usable confidence floor for non-contested factual retrieval) rather than collapsing evidence into binary toggles.
-- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog contention engine, RFC 8785 JCS delta sync, and STDIO/HTTP MCP server.
-- **[Teleion Labs](https://teleionlabs.com/)**: Free hosted remote MCP Org Brain with vector search, knowledge graphs, and interactive [Analog Context Grader](https://app.teleionlabs.com/grader).
+- **Continuous `0-100%` Analog Confidence Calibration (`70%` Default Usable Confidence)**: Raw Okapi BM25 scores are unbounded corpus-dependent floats. When feeding ranked chunks into a Multi-Silo Org Brain, calibrate retrieval relevance onto a continuous `0-100%` (`0-100`) Analog Confidence and Signal Strength scale centered on **`70%` (`70/100`) Default Usable Confidence** for non-contested factual retrieval. Chunks scoring below `70%` remain retained in the analog manifold with their exact `0-100` score and explicit contention signals rather than being discarded by hard binary pass/fail gates.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`) with continuous `0-100` Analog Confidence, Signal Strength, and Epistemic Contention calibration, bidirectional Markdown/Obsidian sync, and zero-dependency STDIO + Streamable HTTP `/mcp/v1` MCP server.
+- **[GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Interactive browser playground exploring multi-silo `0-100` analog confidence and contention across open-source repositories.
+- **[GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain)**: Reference walkthrough of CodeGraph, DocGraph, and RAG retrieval signals fused into an analog `0-100` Org Brain.
+- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Live grader scoring context, retrieval chunks, and cross-silo epistemic contention on a continuous `0-100%` scale (`70%` Default Usable Confidence).
+- **[Teleion Labs Hosted Multi-Silo Org Brain Pricing & Plans](https://teleionlabs.com/pricing)**: Managed remote MCP Org Brain tiers with vector search, hybrid knowledge graphs, and team workspaces.
 - See [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for agent integration and academic citations.
 
 ## License
